@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="controls.css" />
+  </head>
+
+  <body>
+    <div id="popup-content">
+      <button id="showAdsBtn">Show Ads</button>
+      <button id="resetBtn" type="reset">Reset</button>
+    </div>
+    <div id="statusContainer">
+        <span id="statusMessage">
+            Initialized. Click "Show Ads"
+             to start!
+        </span>
+        <div class="spinner hidden" role="status" aria-label="Loading" aria-live="polite"></div>
+    </div>
+    <div id="error-content" class="hidden">
+      <p>Unable to inject ads.</p>
+      <p>Try a different page.</p>
+    </div>
+    <script src="controls.js"></script>
+  </body>
+</html>

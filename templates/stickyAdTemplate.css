@@ -1,0 +1,28 @@
+.stickyAdTemplate {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: o;
+    z-index: 9999999;
+}
+
+.stickyAdContainer {
+    position: relative;
+    margin: auto;
+}
+
+.stickyAdCloseButton {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    background-color: transparent;
+    border: none;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    z-index: inherit;
+}
+
+.stickyAdCloseButton:hover {
+    cursor: pointer;
+}

@@ -1,0 +1,35 @@
+{
+    "manifest_version": 2,
+    "name": "Ad Injector",
+    "version": "1.0",
+  
+    "description": "Adds new ads into current pagebased on encoded markup retrieved via API.",
+  
+    "background": { "scripts": ["background.js"] },
+
+    "permissions": ["activeTab", "storage", "webRequest", "https://storage.cloud.kargo.com/*"],
+  
+    "content_scripts": [{
+        "matches": ["<all_urls>"],
+        "js": ["content_scripts/showads.js"],
+        "css": ["templates/stickyAdTemplate.css", "templates/middleAdTemplate.css"]
+    }],
+
+    "web_accessible_resources": [
+        "templates/stickyAdTemplate.html", "templates/stickyAdTemplate.css", "templates/middleAdTemplate.html", "templates/middleAdTemplate.css"
+    ],
+
+    "browser_action": {
+      "default_title": "Ad Injector",
+      "default_popup": "popup/controls.html",
+      "default_area": "navbar",
+      "default_icon": "icons/syringe-32-light.png",
+      "theme_icons": [{
+        "light": "icons/syringe-32-light.png",
+        "dark": "icons/syringe-32-dark.png",
+        "size": 32
+      }]
+      
+    }
+
+  }
